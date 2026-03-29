@@ -28,3 +28,7 @@ npm start
 - 自动摘要
 - 定时任务（GitHub Actions / cron）
 - 推送到 Telegram / Discord / 邮件
+
+## Notes
+
+Initial scaffold generated locally.
